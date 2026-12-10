@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="MiniStore.Core/MiniStore.Core.csproj" Id="1509cea1-e593-48f3-9773-4ea943e64c50" />
+  <Project Path="MiniStore.Infrastructure/MiniStore.Infrastructure.csproj" Id="57c96f5a-31c0-4fab-9bdb-5af2f723a166" />
+  <Project Path="MiniStore.Tests/MiniStore.Tests.csproj" Id="3d578c2b-93c5-4a25-9279-a3caf5a7fd95" />
+  <Project Path="WebAPI/MiniStore.WebApi.csproj" />
+  <Project Path="WebClient/webclient.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

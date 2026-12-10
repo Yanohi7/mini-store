@@ -1,0 +1,98 @@
+.product-photo-placeholder {
+  grid-row: 2;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 14px;
+  min-height: 0;
+  padding: 18px;
+  overflow: auto;
+  color: var(--muted);
+}
+
+.product-photo-icon {
+  position: relative;
+  box-sizing: border-box;
+  width: clamp(88px, 12vw, 144px);
+  aspect-ratio: 1.4;
+  margin: 0 0 8px;
+  border: 2px solid #66656d;
+  border-radius: 8px;
+}
+
+.product-photo-icon > span {
+  position: absolute;
+  inset: 14% 11%;
+}
+
+.product-photo-icon > span::before {
+  position: absolute;
+  top: 2%;
+  left: 11%;
+  width: 15%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #777680;
+  content: '';
+}
+
+.product-photo-icon > span::after {
+  position: absolute;
+  inset: 14% 0 0;
+  background: #777680;
+  clip-path: polygon(0 83%, 30% 39%, 45% 62%, 67% 20%, 100% 77%, 100% 100%, 0 100%);
+  content: '';
+}
+
+.product-photo-icon::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 126%;
+  height: 3px;
+  transform: translate(-50%, -50%) rotate(-38deg);
+  border-radius: 4px;
+  background: #9b99a5;
+  box-shadow: 0 0 0 4px #1b1b1e;
+  content: '';
+}
+
+.product-photo-placeholder .store-button {
+  padding: 6px 12px;
+}
+
+.product-photo-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 10px;
+}
+
+.product-photo-field input[type='file'] {
+  min-width: 0;
+  padding: 4px 7px 4px 4px;
+}
+
+.product-photo-field input::file-selector-button {
+  margin-inline-end: 8px;
+  padding: 4px 9px;
+  border: 1px solid var(--panel-border);
+  border-radius: 3px;
+  background: #222225;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.product-photo-field input::file-selector-button:hover {
+  background: #303034;
+}
+
+.product-photo-thumbnail {
+  box-sizing: border-box;
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--panel-border);
+  border-radius: 3px;
+  object-fit: contain;
+}
